@@ -1,0 +1,23 @@
+{
+  "name": "content-agent-studio",
+  "version": "1.0.0",
+  "description": "Agentes paralelos de conteúdo + vídeo Remotion",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "remotion:preview": "npx remotion preview src/remotion/index.jsx",
+    "remotion:render": "npx remotion render src/remotion/index.jsx ContentVideo out/video.mp4"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "@anthropic-ai/sdk": "^0.24.0"
+  },
+  "devDependencies": {
+    "remotion": "^4.0.0",
+    "@remotion/cli": "^4.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}
